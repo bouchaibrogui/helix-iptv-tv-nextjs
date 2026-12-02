@@ -33,6 +33,7 @@ export const metadata: Metadata = {
   },
   icons: { icon: [{ url: '/favicon.ico' }, { url: '/logo-helix.svg', type: 'image/svg+xml' }], apple: '/logo-helix.svg' },
   robots: { index: true, follow: true },
+  verification: { other: { 'msvalidate.01': 'E37583D7AAC066138F23618DBD2D9E87' } },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
