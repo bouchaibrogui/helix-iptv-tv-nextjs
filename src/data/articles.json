@@ -5447,5 +5447,438 @@
     "slug": "helix-iptv-payment-methods",
     "source": "helix-iptv-tv.com",
     "title": "Helix IPTV Payment Methods: How Paying Actually Works"
+  },
+  {
+    "blocks": [
+      {
+        "text": "Helix IPTV on LG TV is one of the nicer setups you can put together, and also one of the more confusing the first time. LG runs webOS, its own operating system, and webOS does not run Android apps. There is no Helix app in the LG Content Store, no TiviMate, and no way to sideload one in. What you get instead is a choice between three routes: a webOS IPTV player app that loads your Helix playlist, a Firestick or Android TV box plugged into an HDMI port, or screen sharing from a phone. The first keeps everything on the TV itself. The second gives you the fullest player, with the best guide and catch-up. The third costs nothing and works in a pinch. This article walks through all three, with the exact steps, the picture quality you can expect on a C3 or C4 OLED, and the mistakes that waste the most time.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Helix IPTV on LG TV: the short answer",
+        "type": "h"
+      },
+      {
+        "text": "Install a webOS IPTV player app from the LG Content Store, Smart IPTV or Smart STB are the two names LG owners search for most, then load your Helix playlist into it with the Xtream Codes login or the M3U link Helix sends after activation. The player app shows a MAC address on screen. You enter that address on the app's website, upload the playlist, and restart the app on the TV. That is the whole job. No developer mode, no USB stick, no hidden service menu. A 2023 C3, a 2024 C4, a G3, or a budget UQ75 all take the same steps, because the setup lives in the player app, not in the television model. Start with the 24-hour free trial before you pay for a plan, so you can test the exact TV, the exact Wi-Fi, and the exact channels you watch at the hour you normally watch them.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "What you need before you start",
+        "type": "h"
+      },
+      {
+        "text": "Four things, and it helps to have all of them on the table before you touch the remote. First, the LG TV connected to the internet, by Wi-Fi or Ethernet cable, with the LG Content Store reachable. Second, your Helix login details: the Xtream Codes server URL, username and password, or the M3U playlist link, which Helix sends on WhatsApp after activation. Third, a phone or laptop nearby, because the playlist is uploaded through the player app's website, not on the TV itself. Fourth, about twenty minutes and a bit of patience for the first channel load, which is always the slowest one. The trial message to send is simple: hello helix-iptv-tv.com, I want to start my 24-hour free trial. Send it to +212 604 034 330 and the login arrives in the same chat.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Check your LG model and webOS version first: Settings, then General, then About This TV, and note the webOS number before you buy any player app.",
+          "Open the LG Content Store on the TV itself and search for the player app there, so you know it is available on your exact model.",
+          "Write down the MAC address exactly as the player app shows it, including every colon, because one wrong character sends the playlist nowhere.",
+          "Ask Helix for the Xtream Codes login: server URL, username and password, plus the M3U link as a backup.",
+          "Load the playlist on the player app's website from a phone or laptop, then restart the app on the TV and wait for the first load.",
+          "Build a favourites list on day one instead of scrolling through thousands of channels every evening.",
+          "Test a live sports channel at peak time, around 20:00 on a match night, before the trial ends."
+        ],
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "text": "Route 1: a webOS IPTV player app",
+        "type": "h"
+      },
+      {
+        "text": "This is the route most LG owners end up keeping. Smart IPTV, often shortened to SIPTV, has been in the LG Content Store for years. You open it once and it shows a MAC address, something like 00:1A:79:xx:xx:xx, on a plain screen. On a phone or laptop you open the Smart IPTV website, type in that MAC address, paste the M3U link Helix sent you, or enter the Xtream Codes server, username and password, and press upload. Restart the app on the TV. The channels appear, grouped by country and category, with a programme guide beside them. Smart STB works the same way, with a different website for the upload. Both apps charge a small one-off activation fee after a short free period, usually a few euros, paid on their own website, not to Helix. That fee surprises people. It is the player app's price, separate from the Helix subscription.",
+        "type": "p"
+      },
+      {
+        "text": "The picture through a webOS player app is good, and the guide is serviceable rather than beautiful. You get a channel list, a now-and-next strip, and a grid guide on most models, but the guide can take a minute to fill on the first load, and catch-up is limited to what the player supports. Favourites work. Search works, though it is slower than typing on a phone. The Magic Remote helps a lot here: the pointer makes scrolling a long channel list far less painful than arrow keys, and voice search on newer remotes finds channels by name. If the guide stays empty after the first load, the cause is usually the EPG source, not the playlist, and the fix is covered in the [Helix IPTV EPG guide](/blog/helix-iptv-epg-guide/) on this site.",
+        "type": "p"
+      },
+      {
+        "level": 3,
+        "text": "Smart IPTV on LG: the steps in order",
+        "type": "h"
+      },
+      {
+        "text": "Open the LG Content Store from the home screen, search for Smart IPTV, and install it. Open the app and write down the MAC address on the welcome screen. On your phone, open the Smart IPTV upload page, enter the MAC address, and paste the M3U link from Helix, or choose Xtream Codes and enter the server URL, username and password. Press upload and wait for the confirmation. Back on the TV, close the app fully and open it again. The first load takes a while, sometimes two or three minutes, while the channel list and guide download. Do not restart the TV mid-load; an interrupted first load is the most common reason the list comes back half empty. Once the channels are there, open Settings inside the app and set the EPG source to the one Helix gave you, then restart the app once more so the guide fills in.",
+        "type": "p"
+      },
+      {
+        "level": 3,
+        "text": "TiviMate and other Android players are not on webOS",
+        "type": "h"
+      },
+      {
+        "text": "This is the point where LG owners lose the most time. TiviMate is the player most IPTV guides recommend, and it is excellent, but it is an Android app. It is not in the LG Content Store and it cannot be installed on webOS by any normal method. The same goes for OTT Navigator, IPTV Smarters on its own, and every other Android player. Searching the store for them returns nothing, and the APK files floating around the web do not run on a webOS television. If you want TiviMate specifically, the answer is a Firestick or an Android TV box on an HDMI port, which is the next route. Trying to force an Android player onto webOS wastes an evening and ends in the same place.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Route 2: Firestick or Android TV box on HDMI",
+        "type": "h"
+      },
+      {
+        "text": "Plug a Fire TV Stick 4K into a spare HDMI port, connect it to the same Wi-Fi, and you have an Android player on your LG screen. TiviMate installs from the Firestick's own store in a few minutes, and the Xtream Codes login goes in directly, server URL, username, password, no MAC address dance, no upload website. The guide is richer, catch-up works on far more channels, recording is possible with a USB drive on some setups, and the interface is the one most IPTV users already know. The full steps are in the [Helix IPTV Firestick setup](/blog/helix-iptv-firestick-setup/) article. An Android TV box does the same job and adds an Ethernet port, which matters if your Wi-Fi is weak behind the TV. The trade-off is a second remote, a second interface, and a device that needs its own updates. For a main living-room set that carries the evening match, most heavy viewers pick this route and never look back.",
+        "type": "p"
+      },
+      {
+        "text": "One practical note: use the HDMI port that supports the highest bandwidth on your set, usually HDMI 1 or the port marked eARC, and turn on HDMI-CEC in the LG settings so the TV remote can control the Firestick's basics. The Firestick 4K Max handles 4K streams without breaking a sweat, while the older basic Fire TV Stick can stutter on 4K sport. If you already own a Firestick, try it first; if you are buying one for this job, the 4K Max is the one to get.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Route 3: screen sharing from a phone",
+        "type": "h"
+      },
+      {
+        "text": "LG TVs take AirPlay from an iPhone and Smart View or Miracast from a Samsung or other Android phone, and both will put Helix on the big screen without installing anything. Open the Helix player app on the phone, start a channel, and cast it. It works, and it costs nothing, but it is the weakest of the three routes. The phone has to stay awake and nearby, a call or a notification can interrupt the picture, and the quality depends on the phone's Wi-Fi rather than the TV's. It is a fine way to test the service on a friend's TV or to watch one match at someone else's house. As a daily setup it gets old fast. Use it to confirm Helix works for you, then pick route one or two for the real setup.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Picture quality: what 4K really looks like on an LG TV",
+        "type": "h"
+      },
+      {
+        "text": "An LG OLED shows the difference between a real 4K channel and an upscaled HD one more clearly than most screens, because the panel is that good. Helix carries 4K channels, and on a C3 or C4 they look superb when the line is fast enough: sharp grass on a football pitch, clean edges on a news studio, no banding in dark scenes. The number that decides it is your internet speed at the TV. 4K needs a steady 25 Mbps to the television itself, not to the router in the next room. HD is comfortable at 10 Mbps. If the TV is on Wi-Fi two rooms from the router, run a speed test from the TV's own browser or from a phone standing next to the TV, and trust that number, not the number on your broadband contract. Ethernet is the honest fix when Wi-Fi is the bottleneck; a cheap cable to the TV beats a new router for this job.",
+        "type": "p"
+      },
+      {
+        "text": "Two settings on the TV matter as well. Turn off the energy-saving mode that dims the panel, because it also throttles the Wi-Fi on some LG models. And in the player app, set the video decoder to hardware decoding where the option exists, which keeps 4K smooth and the TV cool. If a 4K channel freezes while HD channels play fine, the problem is almost always bandwidth, not the playlist. Drop to the HD version of the same channel for the match and sort the connection out after.",
+        "type": "p"
+      },
+      {
+        "rows": [
+          [
+            "Route",
+            "Setup time",
+            "Guide and features",
+            "Best for"
+          ],
+          [
+            "Smart IPTV / Smart STB on webOS",
+            "About 20 minutes",
+            "Good picture, basic guide",
+            "Daily viewing on the TV itself"
+          ],
+          [
+            "Firestick 4K on HDMI",
+            "About 15 minutes",
+            "Best guide, full player features",
+            "Heavy viewers and live sport"
+          ],
+          [
+            "Android TV box on HDMI",
+            "About 20 minutes",
+            "Best guide, full player features",
+            "A main set with Ethernet"
+          ],
+          [
+            "Screen sharing from a phone",
+            "About 2 minutes",
+            "Depends on phone Wi-Fi",
+            "Quick tests and guests"
+          ],
+          [
+            "LG apps only, no playlist",
+            "None",
+            "No Helix channels",
+            "Not a Helix setup"
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 2,
+        "text": "The EPG on LG: what to expect",
+        "type": "h"
+      },
+      {
+        "text": "The programme guide is where LG setups show their rough edges. On Smart IPTV the guide fills channel by channel, and on a big playlist it can take several minutes before every row has programme data. Some channels will show now-and-next only, with no data further ahead, because the guide source Helix provides does not cover every channel seven days out. That is normal, and it is the same on every player. What is not normal is a completely blank guide after two restarts, or a guide stuck on yesterday's programmes. Both point at the EPG source setting in the app, and the step-by-step fix is in the Helix IPTV EPG guide on this site. A Firestick with TiviMate hides most of this, because TiviMate refreshes the guide in the background and shows a cleaner grid.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Helix IPTV prices for LG TV owners",
+        "type": "h"
+      },
+      {
+        "text": "The price is the same whatever screen you watch on. Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months, and $99.99 for twelve months, with multi-device twelve-month plans at $159.99 for two devices, $224.99 for three, and $269.99 for four. Basic costs $14.99 for one month, $24.99 for three months, $39.99 for six months, and $59.99 for twelve months, with two-device at $109.99, three-device at $159.99, and four-device at $199.99. Premium is the one with the 4K channels and the bigger on-demand library, which is the point of watching on an LG OLED in the first place. Basic is HD and FHD only. The player app fee, a few euros one-off for Smart IPTV or Smart STB, is separate and goes to the app maker. Start on the free 24-hour trial, test the 4K channels on your own set at peak time, and only then pick a length.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Common problems on LG TVs and the fix",
+        "type": "h"
+      },
+      {
+        "text": "The app says the playlist is empty. Nine times out of ten the MAC address was typed with a mistake on the upload website, or the M3U link was pasted with a missing character. Reopen the app, read the address again slowly, and re-upload. The channels load but the picture freezes every few seconds. That is bandwidth or Wi-Fi, not the subscription. Move the router closer, switch the TV to Ethernet, or drop from 4K to HD for the evening. The app asks for payment after a week. That is Smart IPTV's one-off activation fee, paid on the app's own website. The sound works but the picture is black on some channels. Change the decoder setting in the app from hardware to software, or the other way round, and restart the channel. The TV forgets the playlist after a power cut. Some LG models clear app data on a hard power loss; re-uploading the playlist from the phone takes two minutes once you have done it once.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "LG TV vs Samsung TV for Helix IPTV",
+        "type": "h"
+      },
+      {
+        "text": "Both are the same job with different shop names. Samsung runs Tizen and uses Smart IPTV or Smart STB from the Samsung Apps store; LG runs webOS and uses the same two apps from the LG Content Store. The steps are nearly identical, the same MAC address upload, the same Xtream Codes login, the same wait for the first load. The differences are small: LG's Magic Remote pointer makes long channel lists easier to scroll, Samsung's Tizen apps tend to load the guide a touch faster, and LG OLED panels show 4K sport at its best. If you own both brands in different rooms, set them up the same way and use one Helix multi-device plan across them. The full Samsung walkthrough is in the [Helix IPTV on Samsung TV](/blog/helix-iptv-on-samsung-tv/) article.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "The setup that lasts",
+        "type": "h"
+      },
+      {
+        "text": "Pick the route that matches how much you watch. A webOS player app is enough for the evening news and a film now and then. A Firestick or Android box is the right call for a household that watches live sport every week, because the guide, the catch-up and the remote all work harder. Screen sharing is for testing, not for living with. Whatever you pick, test it on the free trial first: hello helix-iptv-tv.com, I want to start my 24-hour free trial, sent to +212 604 034 330 on WhatsApp. Load the playlist, watch a match at peak time, check the 4K channels on your own panel, and decide with the remote in your hand instead of a review on a screen.",
+        "type": "p"
+      }
+    ],
+    "date": "2026-12-04",
+    "faq": [
+      {
+        "a": "No. LG televisions run webOS, not Android, so there is no native Helix app and no TiviMate in the LG Content Store. You watch Helix by loading your playlist into a webOS IPTV player app such as Smart IPTV or Smart STB, or by plugging in a Firestick or Android TV box.",
+        "q": "Is there a Helix IPTV app for LG TV?"
+      },
+      {
+        "a": "Smart IPTV is the most widely used option, and Smart STB is the usual alternative. Both are in the LG Content Store, both show a MAC address you register on their website, and both load the Helix playlist from the M3U link or Xtream Codes login. Smart IPTV charges a small one-off activation fee after a short free period.",
+        "q": "Which IPTV player app works best on LG webOS?"
+      },
+      {
+        "a": "Open Smart IPTV on the TV and note the MAC address it shows. On a phone or laptop, open the Smart IPTV upload page, enter the MAC address, paste the Helix M3U link or the Xtream Codes server, username and password, press upload, then restart the app on the TV and wait for the first load.",
+        "q": "How do I load my Helix playlist on an LG TV?"
+      },
+      {
+        "a": "Yes, on the channels Helix carries in 4K. You need a steady 25 Mbps to the TV itself, and the Firestick 4K route or a webOS player app both play 4K on C3 and C4 OLEDs. If 4K freezes while HD plays fine, the connection is the bottleneck, not the playlist.",
+        "q": "Can I watch Helix IPTV in 4K on my LG TV?"
+      },
+      {
+        "a": "Yes, the same Helix subscription works on LG, Samsung, Firestick, phone and laptop. Multi-device plans cover two, three or four devices for twelve months at $159.99, $224.99 and $269.99 on Premium. One device at a time on a single-device plan, so pick multi-device if two rooms watch at once.",
+        "q": "Does one Helix subscription work on my LG TV and my phone?"
+      }
+    ],
+    "full": true,
+    "image": "/blog-helix-27.jpg",
+    "intent": "informational",
+    "keyword": "helix iptv on lg tv",
+    "metaDescription": "Helix IPTV works on LG TVs through webOS player apps, a Firestick, or screen sharing. Setup steps, playlist login, 4K quality, prices, and live sport tips.",
+    "metaTitle": "Helix IPTV on LG TV: webOS Setup Guide",
+    "quick": "Yes, Helix IPTV works on LG TVs, but there is no Helix app in the LG Content Store, because LG televisions run webOS and Helix is built around Android-style players and the Xtream Codes and M3U playlist system. The normal route is a webOS IPTV player app such as Smart IPTV or Smart STB: install it from the LG Content Store, note the MAC address it shows, and load your Helix playlist through the app's website with the login Helix sends after activation. The channels, programme guide and on-demand library then appear on the TV. A Firestick or Android TV box on an HDMI port gives the fuller player experience, with a richer guide and catch-up, and screen sharing from a phone works as a free backup.",
+    "slug": "helix-iptv-on-lg-tv",
+    "source": "helix-iptv-tv.com",
+    "title": "Helix IPTV on LG TV: webOS Setup That Actually Works"
+  },
+  {
+    "blocks": [
+      {
+        "text": "Helix IPTV EPG not working usually looks worse than it is. The channels are playing fine, the picture is sharp, and the programme guide is empty. The guide is a separate download from the channels themselves. It comes from a different server, in a format called XMLTV, and it has its own refresh cycle, its own failure modes, and its own settings in your player app. When it stops working, the playlist is almost never the problem. This article works through the causes in the order you should check them, from the thirty-second fixes to the ones that need a message to Helix, so you stop guessing and start with the check that actually matches your symptom.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Helix IPTV EPG not working: the quick checks first",
+        "type": "h"
+      },
+      {
+        "text": "Start here, before you touch any settings. Force the guide to refresh. In TiviMate, that is Settings, then EPG, then Update. In Smart IPTV on a Samsung or LG television, restart the app and let it sit on the guide for a full minute. In IPTV Smarters, open the guide, pull down, and wait. A guide that is empty for a minute and then fills in was never broken; it was still downloading. A playlist with thousands of channels pulls a large guide file, and the first load after a restart can take two or three minutes on a slow line. The second check is the clock. If the guide shows programmes from three hours ago, or shows tonight's match as starting at midnight, the device clock or timezone is wrong, and the guide is displaying the right data against the wrong time. Check the time on the device, not on the wall. The third check is the obvious one people skip: open a channel and confirm it plays. If nothing plays, the problem is the connection or the playlist, not the guide, and the fixes in the [Helix IPTV buffering fix](/blog/helix-iptv-buffering-fix/) article are the ones you need.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "What the EPG is and why it fails on its own",
+        "type": "h"
+      },
+      {
+        "text": "A channel list and a programme guide are two different things that happen to live in the same app. The channel list comes from your playlist, the M3U link or the Xtream Codes login. The guide comes from an EPG source, a big XML file that maps each channel to its programmes for the next few days. Your player downloads that file on a schedule, usually every few hours, and stores it on the device. Three things can go wrong independently. The EPG source can be missing, because the player never got one, or because an update wiped it. The source can be stale, because the last download failed and the player is showing old data. Or the channel IDs in the playlist and the IDs in the guide file can stop matching, so the guide has the programmes but cannot attach them to the right channels. Each failure looks different on screen, and each has a different fix. Knowing which one you are looking at saves the afternoon of reinstalling everything.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Symptom by symptom: read the screen before you fix anything",
+        "type": "h"
+      },
+      {
+        "text": "An empty guide on every channel, with the channels themselves playing, points at a missing or unreachable EPG source. The player has no guide file at all. A guide that shows programmes but they are hours out of step points at the device clock or timezone. A guide that is full on some channels and blank on others points at a channel ID mismatch, or at a guide source that only covers part of the playlist. A guide that was fine yesterday and blank today points at a failed refresh, often after a power cut, an app update, or a night when the device was off at the scheduled refresh time. A guide that fills in slowly, row by row, over several minutes is not broken at all; the file is large and the connection is doing its best. Match the symptom first, then apply the fix for that symptom, and check the screen after each step instead of changing five settings at once.",
+        "type": "p"
+      },
+      {
+        "rows": [
+          [
+            "Symptom",
+            "Likely cause",
+            "Fix that matches"
+          ],
+          [
+            "Guide empty on every channel",
+            "No EPG source set, or source unreachable",
+            "Set or re-enter the EPG source, then force a refresh"
+          ],
+          [
+            "Programmes hours out of step",
+            "Device clock or timezone wrong",
+            "Correct the time and timezone, then refresh the guide"
+          ],
+          [
+            "Guide full on some channels, blank on others",
+            "Channel IDs do not match the guide",
+            "Reassign the EPG source, or switch to the source Helix provides"
+          ],
+          [
+            "Guide fine yesterday, blank today",
+            "Refresh failed overnight",
+            "Force a manual refresh, then restart the player app"
+          ],
+          [
+            "Guide fills slowly, row by row",
+            "Large guide file on a slow line",
+            "Wait three minutes, then shorten the guide days in settings"
+          ],
+          [
+            "Guide shows yesterday's programmes",
+            "Stale cached guide file",
+            "Clear the EPG cache in the player, then refresh"
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "level": 2,
+        "text": "Fix 1: force a refresh and give it time",
+        "type": "h"
+      },
+      {
+        "text": "Open the EPG settings in your player and run a manual update. In TiviMate, go to Settings, EPG, and tap Update, then stay on the guide screen and watch it fill. In IPTV Smarters, open the TV guide and pull to refresh. On Smart IPTV and Smart STB on a television, there is no manual refresh button; restart the app and wait a full two minutes on the guide screen without pressing anything. The mistake people make here is refreshing three times in thirty seconds and concluding it is broken. Each refresh restarts the download. One refresh, then patience, is the fix. If the guide is still empty after three minutes, move on to the next fix; the download itself is failing, and repeating it will not change that.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Fix 2: check the clock and the timezone",
+        "type": "h"
+      },
+      {
+        "text": "The guide is a timetable, and a wrong clock makes a right timetable look wrong. Open the device settings and check the time, the date, and the timezone. The most common case is a Firestick or Android box set to the wrong timezone after a move, a reset, or a first setup done in a hurry. A guide that shows the evening news at 03:00 is a timezone problem, not a Helix problem. Set the timezone to your real one, set the time to automatic, restart the player app, and refresh the guide. The programmes should snap into place within a minute. This fix also explains the guide that looks fine on the phone but wrong on the TV: two devices, two timezones, one playlist.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Fix 3: re-enter the EPG source",
+        "type": "h"
+      },
+      {
+        "text": "This is the fix that solves most empty guides. In TiviMate, open Settings, then EPG, and look at the EPG sources list. If it is empty, or if the source shows an error, the player has nothing to download. Helix provides the EPG source address with the login details; if you no longer have it, ask on WhatsApp and it comes back in the same chat. Enter the source URL exactly, save it, assign it to the playlist, and force a refresh. In IPTV Smarters, the EPG source is set when the playlist is added; editing the playlist and re-saving it re-links the guide. On Smart IPTV, the EPG source is set on the upload website next to the playlist, not on the TV, so the fix happens on your phone: open the upload page, enter the MAC address, and check the EPG URL field. One character wrong in that URL and the guide stays blank forever, with no error message to tell you why. Copy it, do not type it from memory.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Fix 4: clear the EPG cache",
+        "type": "h"
+      },
+      {
+        "text": "A guide that shows yesterday's programmes is showing a cached file that never got replaced. TiviMate keeps the guide in its own storage, and a failed refresh can leave the old file in place. In TiviMate, go to Settings, then EPG, and clear the EPG data, then run a fresh update. In IPTV Smarters, clearing the app cache in the Android settings does the same job. On a Firestick, go to Settings, Applications, Manage Installed Applications, open the player, and clear its cache. Do not clear the app data unless you are ready to log in again; the cache alone is enough for a stale guide. After clearing, force one refresh and give it two minutes. The guide rebuilds from scratch, and the stale rows disappear with it.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Fix 5: shorten the guide and lighten the load",
+        "type": "h"
+      },
+      {
+        "text": "A playlist with thousands of channels pulls a guide file that can be tens of megabytes, and on a slow line or an older Firestick that download can time out and leave the guide half built. The fix is to ask for less. In TiviMate's EPG settings, reduce the number of days the guide keeps, from seven to two or three. The guide covers fewer days ahead, but it loads completely and quickly, which is the better trade. The same setting exists in most players under a name like EPG days or guide range. While you are there, check that the player is not trying to download the guide for every playlist at once if you run more than one. One playlist, one guide, and a short range will fill in before the match starts. The full walkthrough of the guide itself, including the settings that matter and the ones to leave alone, is in the [Helix IPTV EPG guide](/blog/helix-iptv-epg-guide/) on this site.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Fix 6: check the connection at the device",
+        "type": "h"
+      },
+      {
+        "text": "The guide downloads over the same connection as the channels, but it fails first, because it is one large file instead of a steady stream. A channel can buffer through a weak signal; a guide download that drops halfway simply fails. Run a speed test from the device itself, or from a phone standing next to the TV, and look at the number. The guide needs a stable few megabits, nothing heroic, but it needs them without dropouts. If the TV is on Wi-Fi two rooms from the router, try an Ethernet cable, or move the Firestick to the HDMI port closest to the router side of the room. A guide that fails every evening at the same time, when the household is streaming, is a congestion problem, and a wired connection is the fix that actually holds.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Fix 7: reinstall the player, but only as a last step",
+        "type": "h"
+      },
+      {
+        "text": "Reinstalling the player app is the fix people try first and should try last. It wipes the playlist, the favourites, the EPG source and the settings, and it only helps when the app's own stored data is corrupt, which is rare. Try it after the six fixes above, and only if the guide is blank on a fresh playlist on a second device as well. Uninstall the player, restart the device, install it again from the official store, and enter the Helix login from scratch, including the EPG source. If the guide works on the second device but not the first, the problem was the first device all along, and the reinstall is justified. If the guide is blank on both, the cause is upstream, and a reinstall changes nothing.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "When the problem is not on your side",
+        "type": "h"
+      },
+      {
+        "text": "Sometimes the guide source itself is down. The provider that builds the XMLTV file can have an outage, or a channel can change its ID overnight and drop out of the guide until the mapping catches up. The signs are specific: the guide is blank on every device, on every player, at the same time, while the channels play perfectly. When you see that, stop changing settings and send a message to Helix on WhatsApp at +212 604 034 330. Say which channels have no guide and since when, and ask whether the EPG source is being updated. The answer usually comes back within the day, and the guide returns on its own with the next refresh. Trying a different player during an upstream outage only adds a second setup to fix later. If you are still on the free trial, this is a useful test in itself: hello helix-iptv-tv.com, I want to start my 24-hour free trial, and watch whether the guide fills in over the first evening.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "The guide on each device, in short",
+        "type": "h"
+      },
+      {
+        "text": "TiviMate on a Firestick or Android box gives the best guide experience of the common players: a clean grid, background refresh, and a per-playlist source setting that is easy to reach. IPTV Smarters on a phone or tablet is close behind, with a pull-to-refresh guide that recovers well from a failed download. Smart IPTV and Smart STB on LG and Samsung televisions are the weakest, because the EPG source is set on a website rather than on the TV, and there is no manual refresh button. That does not make them bad choices; it makes the first setup the moment to get the EPG URL right, because fixing it later means going back to the phone. The device walkthroughs, including the exact menu paths for each screen, are in the [Helix IPTV on smart TV](/blog/helix-iptv-on-smart-tv/) article. Pick the player that matches the screen, set the source once, and let the refresh schedule do the rest.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Match the symptom to the fix before you change anything: empty everywhere means a missing source, wrong times mean a wrong clock.",
+          "Force one manual refresh, then wait a full two or three minutes before you decide it failed.",
+          "Re-enter the EPG source from the Helix login details, copied exactly, never typed from memory.",
+          "Clear the EPG cache when the guide shows yesterday's programmes.",
+          "Shorten the guide range to two or three days if it loads slowly or times out.",
+          "Test the guide on a second device before you reinstall anything.",
+          "Ask Helix on WhatsApp if the guide is blank on every device at once; that points upstream."
+        ],
+        "type": "list"
+      },
+      {
+        "level": 2,
+        "text": "A guide that stays fixed",
+        "type": "h"
+      },
+      {
+        "text": "The EPG is not a set-and-forget feature; it is a file that downloads on a schedule, and it needs that schedule to run. Leave the device on or in standby overnight once or twice a week so the refresh happens. Keep the player app updated, because updates fix the guide bugs that older versions carry. Keep the EPG source that Helix gave you in the same chat thread as your login, so you can paste it again instead of hunting for it. And when the guide does break, start at the top of this list, not at the bottom. The thirty-second refresh fixes more guides than the reinstall ever will, and the clock check fixes the ones that look impossible. The channels are the service. The guide is what makes the service usable at eight in the evening, when you want to know what is on, not what was on.",
+        "type": "p"
+      }
+    ],
+    "date": "2026-12-04",
+    "faq": [
+      {
+        "a": "Almost never. The guide is a separate download from the channels, so an empty guide with working channels means the EPG source is missing, stale, or mismatched. Re-enter the EPG source from the Helix login details, force a refresh, and give it two or three minutes before you try anything else.",
+        "q": "Does an empty EPG mean my Helix subscription stopped working?"
+      },
+      {
+        "a": "Open the device settings and check the time, date and timezone. A guide that shows programmes hours out of step is displaying the right data against the wrong clock. Set the timezone to your real one, set the time to automatic, restart the player, and refresh the guide.",
+        "q": "Why does my Helix EPG show the wrong time for every programme?"
+      },
+      {
+        "a": "The guide file for a large playlist is big, and on a slow line the first download can take two or three minutes. Wait that long before you decide it failed. If it still does not fill in, shorten the guide range to two or three days in the EPG settings, which makes the file smaller and the download faster.",
+        "q": "Why does the EPG take so long to load on my Firestick?"
+      },
+      {
+        "a": "Yes. In TiviMate, clear the EPG data in the EPG settings, then run a manual update. In IPTV Smarters, clear the app cache in the Android settings. On Smart IPTV, the EPG source is set on the upload website, so check the EPG URL there. After clearing, force one refresh and wait two minutes.",
+        "q": "How do I clear the EPG cache on Helix IPTV?"
+      },
+      {
+        "a": "Yes, if the guide is blank on every device and every player at the same time while the channels play fine. That pattern points at the EPG source itself rather than your setup. Message Helix on WhatsApp at +212 604 034 330, say which channels are affected and since when, and the guide usually returns with the next refresh.",
+        "q": "Can the Helix EPG be down for everyone at once?"
+      }
+    ],
+    "full": true,
+    "image": "/blog-helix-28.jpg",
+    "intent": "informational",
+    "keyword": "helix iptv epg not working",
+    "metaDescription": "Helix IPTV EPG empty, wrong times, or half missing? Causes in order, from a forced refresh and clock check to the EPG source, with the fix for each symptom.",
+    "metaTitle": "Helix IPTV EPG Not Working: 9 Fixes That Work",
+    "quick": "Usually no. The programme guide is a separate download from the channels, so an empty guide with working channels means the EPG source is missing, stale, or mismatched, not that the subscription stopped. Start with a forced refresh: in TiviMate go to Settings, then EPG, then Update, and wait two or three minutes while the guide fills in, because a large playlist pulls a large guide file. Next check the device clock and timezone, since a wrong clock makes the right guide look hours out of step. Then re-enter the EPG source from the login details Helix sent, copied exactly, and clear the EPG cache if the guide shows yesterday's programmes. If the guide is blank on every device at once while the channels play fine, the source itself is down and a message to Helix on WhatsApp is the fix.",
+    "slug": "helix-iptv-epg-not-working",
+    "source": "helix-iptv-tv.com",
+    "title": "Helix IPTV EPG Not Working? Fixes That Bring the Guide Back"
   }
 ]
