@@ -7259,5 +7259,474 @@
     "q": "How much mobile data does streaming Helix IPTV use?"
    }
   ]
+ },
+ {
+  "slug": "helix-iptv-on-mac",
+  "title": "Helix IPTV on Mac: Best Players, Setup & AirPlay",
+  "keyword": "helix iptv on mac",
+  "intent": "informational",
+  "metaTitle": "Helix IPTV on Mac: Players, Setup & AirPlay",
+  "metaDescription": "Helix IPTV on Mac made simple: best players, Xtream login steps, AirPlay to your TV, fixes for buffering, and Premium plans from $19.99 a month today.",
+  "image": "/blog-helix-35.jpg",
+  "full": true,
+  "date": "2026-12-09",
+  "source": "helix-iptv-tv.com",
+  "quick": "Helix IPTV on Mac works through a player app such as IPTV Smarters Pro, using the Xtream Codes login sent after activation. Install the app, enter the server address, username and password, and live channels, movies, series and the programme guide load together. Apple silicon and recent Intel Macs both handle Full HD and 4K well. AirPlay sends the picture to an Apple TV or compatible television, while HDMI suits a Mac mini under the TV. Premium starts at $19.99 a month, and a free 24-hour trial lets you test your own channels first.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Plenty of people first test helix iptv on mac because the laptop is already on the desk, the screen is sharp, and there is no need to fight for the living-room TV. That makes sense. A MacBook Air on the kitchen table, an iMac in a home office, or a Mac mini tucked under a monitor can all become a proper television once the right player app is installed and your login details are entered. The trick is picking a player that suits macOS, rather than forcing a phone app into a window and hoping for the best. Done properly, live sport, films and series look clean, the guide loads fast, and AirPlay can send the picture to a bigger screen in seconds."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Helix IPTV on Mac: what you need before you start"
+   },
+   {
+    "type": "p",
+    "text": "You need three things: a Mac running a reasonably recent version of macOS, a player app, and the login details sent after you activate a trial or subscription. Helix IPTV works through an Xtream Codes login — a server address, username and password — or through an M3U playlist link. Most Mac users should choose the Xtream option. It pulls in live channels, movies, series and the programme guide together, sorts them into categories, and refreshes them when the line-up changes. An M3U link works too, but some desktop players treat it as a flat list of streams, which gets painful once you are scrolling past thousands of channels looking for one football match."
+   },
+   {
+    "type": "p",
+    "text": "Connection speed matters more than the badge on the laptop. A steady 25 Mbps is a sensible floor for Full HD, while 4K sport wants closer to 50 Mbps with some headroom for everyone else in the house. Wi-Fi is fine in most rooms, but a Mac mini or iMac sitting near the router benefits from an Ethernet cable, especially on a Saturday afternoon when the Premier League, Netflix in another room and a games console all compete at once. If the picture stutters only at peak times, the network is usually the culprit, not the Mac. Test with a cable before blaming the player or the subscription."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The best Mac players for Helix IPTV"
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro is the player most people should try first on a Mac. The macOS version keeps the familiar layout from the TV and phone apps: live TV, movies and series sit in clear sections, categories run down the side, and search actually finds what you typed. You sign in with your Xtream details once, give the playlist a name, and the channels load with logos and guide data. It handles catch-up where available, keeps favourites, and remembers where you stopped a film. On a 14-inch MacBook Pro the interface scales well, and using a mouse or trackpad to flick through categories is quicker than a TV remote ever manages."
+   },
+   {
+    "type": "p",
+    "text": "VLC is the old reliable fallback, and nearly every Mac already has it installed. Open Media, choose Open Network, paste your M3U link, and the playlist appears. VLC plays almost anything you throw at it, which makes it handy for testing whether a stream itself is healthy. The downside is comfort. There is no polished TV guide, channel browsing feels like digging through a file list, and posters for movies and series are absent. Think of VLC as a diagnostic tool and a backup player rather than your daily driver. If a channel plays in VLC but not in your main app, you have learned something useful about where the fault sits."
+   },
+   {
+    "type": "p",
+    "text": "IINA deserves a mention for film nights. It is a free, open-source player built specifically for macOS, with a clean window, good subtitle handling and strong support for modern video formats. You can open an M3U playlist or paste a stream link, and playback on Apple silicon is smooth and light on battery. Like VLC, though, IINA was designed around files, not a live TV guide with thousands of channels. GSE Smart IPTV sits at the other end: it began life on iPhone and iPad, and on Macs with Apple silicon the iPad-style app can run in a window with categories, favourites and an EPG. It is worth trying if you already use GSE on your phone and want the same layout everywhere."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player",
+      "Best for",
+      "Login type",
+      "Guide (EPG)",
+      "Cost"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Everyday live TV, movies and series",
+      "Xtream Codes or M3U",
+      "Yes, full guide",
+      "Free"
+     ],
+     [
+      "VLC",
+      "Testing streams and backup playback",
+      "M3U link",
+      "No proper guide",
+      "Free"
+     ],
+     [
+      "IINA",
+      "Films, subtitles and low battery use",
+      "M3U or stream link",
+      "No",
+      "Free"
+     ],
+     [
+      "GSE Smart IPTV",
+      "Same layout as iPhone and iPad",
+      "Xtream Codes or M3U",
+      "Yes",
+      "Free with optional extras"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "One warning about downloads: get player apps from the Mac App Store or the developer's own website, never from a random download portal that wraps the installer in adware. macOS Gatekeeper will warn you about apps from unidentified developers, and that warning is there for a reason. If an app asks for your Helix password anywhere other than its own login screen, close it. Your login details belong in the player you chose, typed by you, and nowhere else."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Setting up Helix IPTV with an Xtream Codes login"
+   },
+   {
+    "type": "p",
+    "text": "Setup takes about five minutes the first time, and most of that is waiting for the channel list and guide to load. Install IPTV Smarters Pro, open it, and choose the option to log in with Xtream Codes API. You will see fields for a playlist name, username, password and server URL. Copy each one exactly as it was sent to you. A single wrong character in the server address is the most common reason a first login fails, followed closely by an extra space pasted at the end of the password. If you are unsure how the details should look, our [Helix IPTV login guide](/blog/helix-iptv-login) walks through each field and the errors people hit most."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Install IPTV Smarters Pro from the Mac App Store or the developer's website.",
+     "Choose Xtream Codes login and name the playlist something simple, like Helix.",
+     "Paste the server URL, username and password exactly as sent, with no trailing spaces.",
+     "Wait for live channels, movies and series to load before pressing anything else.",
+     "Open the guide once and let the EPG finish downloading for the full schedule.",
+     "Mark your regular channels as favourites so match day starts in two clicks."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Once the playlist loads, spend two minutes organising before you watch anything. Add your everyday channels — news, your football club's usual broadcaster, the kids' favourites — to the favourites list. Check that the guide shows the right times for your time zone, because a guide that is an hour out makes kick-off times confusing. Then play a live channel for a few minutes and a film from the movies section. If both behave, the setup is done."
+   },
+   {
+    "type": "p",
+    "text": "The M3U route suits VLC and IINA users. Your M3U link contains your username and password inside the address itself, so treat it like a password and never post it in a forum or screenshot. In VLC, paste it under Open Network; in IINA, open it as a URL or drag the playlist file onto the window. Channel names may arrive without the tidy categories an Xtream login provides, and the guide may be missing entirely. That trade-off is acceptable for a backup player. For the main screen in the house, the Xtream login inside a proper IPTV app gives a far better evening."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Apple silicon vs Intel Macs: does it matter?"
+   },
+   {
+    "type": "p",
+    "text": "For streaming, barely. An M1 MacBook Air from 2020 plays Full HD and 4K streams without breaking a sweat, because the video decoding happens in dedicated hardware rather than on the main processor. Fans stay silent, battery drain is modest, and you can keep a browser and a spreadsheet open beside the match. Newer M2, M3 and M4 machines add headroom you will mostly notice when loading huge channel lists or jumping quickly between streams. The practical bonus of Apple silicon is app choice: many iPhone and iPad IPTV apps run natively on these Macs, so a player you like on your phone may already be waiting in the App Store under the iPhone and iPad apps tab."
+   },
+   {
+    "type": "p",
+    "text": "Intel Macs still work well, with two caveats. First, some newer player apps have dropped Intel support or stopped updating their Intel builds, so check the system requirements before paying for any premium player features. Second, older Intel laptops run hotter during long 4K sessions, and a MacBook that is already throttling will drop frames in a way that looks like buffering. Lower the stream to Full HD, close heavy browser tabs, and plug into power for a long film. A 2018 MacBook Pro in good health handles Helix IPTV comfortably at Full HD; it is the dust-clogged, battery-swollen survivors that struggle, and they struggle with everything, not just streaming."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Watching on the TV: AirPlay and HDMI"
+   },
+   {
+    "type": "p",
+    "text": "A 13-inch screen is fine for the news, but a Champions League knockout game deserves the big TV. AirPlay is the tidy route if you own an Apple TV or an AirPlay 2 television from Samsung, LG, Sony or Vizio. Start the stream on the Mac, click the AirPlay icon in the menu bar or in the player's controls, and pick the TV. The Mac becomes the remote while the picture and sound move to the television. Quality depends on your Wi-Fi holding two conversations at once — router to Mac, Mac to TV — so a strong signal in that room matters. If AirPlay stutters during fast sport, it is usually the wireless hop, not the stream itself."
+   },
+   {
+    "type": "p",
+    "text": "HDMI is the boring answer that never lets you down. A USB-C to HDMI adapter or a direct HDMI cable from a MacBook Pro or Mac mini sends the picture to any TV with no wireless middleman, and the Mac can stay closed on a stand while you watch. Set the TV as the main display in System Settings if the resolution looks soft, and check that sound is routed to the TV rather than the laptop speakers. Many households run a Mac mini this way permanently, which turns an old computer into a quiet, capable TV box. Viewers who also watch on the move can compare the phone setup in our [Helix IPTV on iPhone guide](/blog/helix-iptv-on-iphone), since the same login covers both screens within your device allowance."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Channels, picture quality and what it costs"
+   },
+   {
+    "type": "p",
+    "text": "On Premium, the line-up runs to 57,000+ live channels with 185,000+ movies and 49,000+ series, in HD, Full HD, 4K and 8K where the source provides it. That covers the channels people actually ask about: Premier League and Champions League football, NFL Sundays, NBA and NHL, UFC and boxing pay-per-views, plus HBO, Showtime and Starz for series. On a Mac screen, 4K sport looks genuinely sharp — you can read shirt numbers across the pitch — while older channels in standard definition will look soft on a Retina display, because no player can invent detail that the broadcaster never sent. Judging picture quality on a news channel and a live 4K match gives a fairer picture than either alone."
+   },
+   {
+    "type": "p",
+    "text": "Pricing is the same whichever screen you watch on. Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months. Households that need more screens can take twelve months on two devices for $159.99, three devices for $224.99, or four devices for $269.99. Basic is the lighter tier at $14.99 a month, $24.99 for three months, $39.99 for six and $59.99 for a year, with twelve-month multi-device plans at $109.99, $159.99 and $199.99. For a Mac that mainly handles sport and films, Premium is the tier most people land on; Basic suits a second screen or a lighter viewing habit."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Fixing the problems Mac users actually hit"
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Black screen with sound, or a spinning wheel"
+   },
+   {
+    "type": "p",
+    "text": "A black screen while audio plays usually points at the player's video decoder rather than your subscription. Quit the app fully, reopen it, and try the same channel again. If the problem follows you, switch the player's decoder setting between hardware and software decoding, or test the channel in VLC with your M3U link. A stream that plays in VLC tells you the channel is alive and the main app needs attention — clearing its cache or reinstalling it fixes most cases. Also check that macOS is not routing the picture to a disconnected external display; a Mac that thinks a second monitor exists can hide the video window on a screen that is not there."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Buffering during live sport"
+   },
+   {
+    "type": "p",
+    "text": "Buffering that appears only during big matches is almost always local bandwidth. Someone else in the house is uploading photos, a games console is downloading a 40 GB update, or the Mac has drifted onto a weak 2.4 GHz Wi-Fi band. Move closer to the router, prefer the 5 GHz band, pause big downloads, and try an Ethernet cable if the Mac sits still. Inside the player, dropping from a 4K stream to the Full HD version of the same channel often ends the stutter instantly with barely any visible difference on a laptop screen. If every channel buffers at every hour on a fast connection, message us on WhatsApp with the channel name and the time it happened, so the line can be checked properly."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Guide missing, wrong times, or empty categories"
+   },
+   {
+    "type": "p",
+    "text": "An empty guide after setup usually means the EPG download was interrupted. Open the player's settings, refresh the playlist and guide data, then leave the app open for a few minutes while it pulls the schedule down. Wrong times mean the Mac's time zone or the player's EPG offset needs adjusting — check System Settings first, since a laptop that travelled recently may still think it is in another country. Empty movie or series categories after a login often clear with a playlist refresh too. Resist the urge to delete and re-add the login repeatedly; one clean refresh, given time to finish, beats five hurried ones."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "macOS settings worth changing"
+   },
+   {
+    "type": "p",
+    "text": "Three settings make Mac viewing calmer. First, stop the display sleeping mid-film: in System Settings under Lock Screen, set the screen to turn off later when plugged in, or use a free utility like Amphetamine for movie nights. Second, tame notifications — Focus mode during a match keeps message banners off the screen when a goal goes in. Third, check the firewall and any VPN. A VPN can help on public Wi-Fi in a hotel, but a slow VPN server will strangle a 4K stream at home, so test with it off before troubleshooting anything else. Households split between Apple and Microsoft can compare notes with our [Helix IPTV on Windows PC guide](/blog/helix-iptv-on-windows-pc), which covers the same login on the other side of the fence."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Is a Mac a good Helix IPTV screen?"
+   },
+   {
+    "type": "p",
+    "text": "Yes — arguably better than people expect. The screens are excellent, the speakers on recent MacBook Pro models are surprisingly full, and a proper player app makes browsing thousands of channels feel quick rather than chore-like. A Mac will not replace a big TV for a houseful of people on derby day, but for a home office, a student room, a kitchen counter or travel, it is hard to beat. Add AirPlay or an HDMI cable and the same laptop covers the living room too. The one thing to avoid is a sketchy player app from an unknown site; stick to known names and the experience stays smooth."
+   },
+   {
+    "type": "p",
+    "text": "The sensible way to judge is on your own machine, with your own channels, before paying. Start the 24-hour free trial, install IPTV Smarters Pro, sign in with the details we send, and watch a live match plus a film that evening. Message us on WhatsApp at +212 604 034 330 with: hello helix-iptv-tv.com, I want to start my 24-hour free trial. If the picture holds and the guide behaves, Premium at $19.99 a month or $99.99 for the year is an easy decision. If your Mac struggles, you will know within a day, and it will have cost you nothing to find out."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I watch Helix IPTV on a MacBook Air?",
+    "a": "Yes. Even the M1 MacBook Air handles Full HD and 4K streams comfortably because video decoding runs in dedicated hardware, so the laptop stays cool and quiet. Older Intel Air models work too, though a long 4K film is kinder at Full HD with the charger plugged in. Install IPTV Smarters Pro, sign in with your Xtream Codes login, and the full channel list, movies, series and guide load in a few minutes."
+   },
+   {
+    "q": "Which player app is best for Helix IPTV on macOS?",
+    "a": "IPTV Smarters Pro is the best starting point for most people. It supports Xtream Codes login, shows live channels, movies and series in clear categories, includes a full programme guide, and keeps favourites and watch history. VLC and IINA are excellent free backups for testing streams with an M3U link, but neither offers a proper TV guide. GSE Smart IPTV suits Apple silicon Macs if you already use it on iPhone or iPad."
+   },
+   {
+    "q": "Can I AirPlay Helix IPTV from my Mac to my TV?",
+    "a": "Yes, if you have an Apple TV or an AirPlay 2 television from brands like Samsung, LG, Sony or Vizio. Start the stream on the Mac, choose the TV from the AirPlay menu, and the picture and sound move to the big screen while the Mac acts as the remote. A strong Wi-Fi signal matters, since the stream travels twice. If AirPlay stutters during live sport, an HDMI cable gives a steadier picture."
+   },
+   {
+    "q": "Does Helix IPTV work on older Intel Macs?",
+    "a": "It does, with sensible expectations. A healthy Intel MacBook Pro or iMac plays Full HD streams without trouble, and 4K usually works when the machine is plugged in and not busy with other heavy tasks. Check that your chosen player still supports Intel before paying for extras, since some newer apps are Apple silicon only. If frames drop during long sessions, switch to the Full HD version of the channel and close heavy browser tabs."
+   },
+   {
+    "q": "How much does Helix IPTV cost for Mac viewing?",
+    "a": "The price is the same on every screen. Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months, with multi-device years at $159.99, $224.99 and $269.99. Basic starts at $14.99 a month and $59.99 for a year. Before paying, use the 24-hour free trial on your own Mac to check your channels, picture quality and guide at home."
+   }
+  ]
+ },
+ {
+  "slug": "helix-iptv-catch-up-tv",
+  "title": "Helix IPTV Catch Up TV: Watch Shows You Missed",
+  "keyword": "helix iptv catch up tv",
+  "intent": "informational",
+  "metaTitle": "Helix IPTV Catch Up TV: Replay Missed Shows",
+  "metaDescription": "Helix iptv catch up tv explained: scroll back in the programme guide, replay missed shows and sport, check archive windows, and try it free for 24 hours.",
+  "image": "/blog-helix-36.jpg",
+  "full": true,
+  "date": "2026-12-09",
+  "source": "helix-iptv-tv.com",
+  "quick": "Helix IPTV catch up TV lets you replay programmes that already aired on supported channels by scrolling backwards in the programme guide and pressing play. It is not a recorder and it is not the film library: each channel keeps its own rolling archive, so availability and how far back you can go vary by channel. In TiviMate or IPTV Smarters Pro, open the guide, find a channel with an archive marker, select yesterday's programme, and watch from the beginning with pause and rewind. Test it on your favourite channels during the free 24-hour trial before paying.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Miss the start of a match, get called into work during the news, or sit down twenty minutes after a drama began and the old answer was simple: tough luck, wait for a repeat. Helix IPTV catch up TV changes that bargain. Instead of treating the schedule as a train you either caught or missed, supported channels keep a rolling archive of programmes that have already aired, and you open yesterday evening, this morning, or the show that finished an hour ago from the same guide you use for live television. It sounds like a small feature until a household starts relying on it every single day."
+   },
+   {
+    "type": "p",
+    "text": "People sometimes confuse catch-up with recording, and the difference matters before you go hunting through menus. You are not asking a box in your living room to save a broadcast, and there is no hard drive filling up in the corner. The archive sits on the provider side, attached to particular channels, and your player asks for a programme that has already finished. That is why one channel may let you scroll back through its schedule while the channel next to it offers nothing at all. The player can display the archive. It cannot invent one for a channel that never supplied it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What helix iptv catch up tv actually means"
+   },
+   {
+    "type": "p",
+    "text": "Think of live television as the present tense. A channel is broadcasting something right now, everyone watching that feed sees roughly the same moment, and if you join late you join in the middle. Catch-up is the recent past tense of that same channel. The programme keeps its place in the electronic programme guide, but selecting it after it aired plays the archived copy from the beginning. You can pause it, rewind a scene you missed, or stop halfway and come back after dinner, much as you would with a film from a library."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Live, catch-up and VOD are three different things"
+   },
+   {
+    "type": "p",
+    "text": "The three labels sit side by side in most player apps, so it helps to separate them cleanly. Live is the channel as it broadcasts. Catch-up is that channel's recent schedule, replayed through the guide. Video on demand, usually shortened to VOD, is a catalogue of films and series episodes you choose by title, with no connection to what any channel aired at a particular hour. A drama might exist in both places at once: in the archive because it aired last night, and in the series library because the whole season lives there."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Feature",
+      "Live TV",
+      "Catch-up",
+      "Movies and series"
+     ],
+     [
+      "What you watch",
+      "The broadcast happening now",
+      "A programme that already aired",
+      "A title chosen from a catalogue"
+     ],
+     [
+      "How you find it",
+      "Channel list or guide",
+      "Scroll back in the guide",
+      "Search or browse by title"
+     ],
+     [
+      "Start time",
+      "You join wherever it has reached",
+      "From the beginning",
+      "Whenever you press play"
+     ],
+     [
+      "How long it stays",
+      "Only while it airs",
+      "A limited archive window",
+      "While the title is in the library"
+     ],
+     [
+      "Best for",
+      "Sport, news and events",
+      "Missed episodes and replays",
+      "Films and full seasons"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "How catch-up works inside your player"
+   },
+   {
+    "type": "p",
+    "text": "On TiviMate, the route most people use starts in the programme guide. Open the guide, move to a channel that carries an archive, and scroll backwards to a programme that has finished. Channels with catch-up commonly show a small archive or clock-style marker, and past programmes that can be played stay selectable instead of turning into dead grey text. Highlight the programme, press OK or select, and the archived stream should start from the beginning. Some setups ask you to long-press OK on the programme first, which opens a small menu with a play or catch-up option. The exact button behaviour can vary with the version of the app and the remote in your hand, so a long press is worth trying when a single press only shows programme details."
+   },
+   {
+    "type": "p",
+    "text": "IPTV Smarters Pro takes a similar approach with slightly different labels. Open Live TV, choose the channel category, and look for the guide or catch-up option attached to the channel. From there you pick a date, then a programme from that day's schedule. On a phone or tablet the same journey is mostly tapping: channel, guide, earlier programme, play. IBO Player and similar Smart TV apps usually expose the archive through the guide as well, although the icon and the wording differ from one app to the next. The underlying idea never changes. You are browsing a schedule backwards, not searching a film catalogue."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Open the live guide in TiviMate, IPTV Smarters Pro or your Smart TV player",
+     "Find a channel marked with an archive, clock or catch-up symbol",
+     "Scroll or swipe backwards to the programme that has already finished",
+     "Select it, or long-press OK if a short press only opens the details",
+     "Press play and use pause, rewind and fast-forward like a library title",
+     "If the programme is greyed out, try another channel or check the guide time"
+    ]
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "Reading the guide without getting lost"
+   },
+   {
+    "type": "p",
+    "text": "A good guide makes catch-up obvious and a poor one hides it, which is why the quality of your programme data matters so much. Programme titles, start times and channel names all come from the guide feed, and when that feed is accurate you can scroll back through an evening in seconds. Our [Helix IPTV EPG guide](/blog/helix-iptv-epg-guide) walks through refreshing guide data and fixing channels that show no programme information, and it is worth reading if your guide looks blank or stale. A blank guide does not always mean the archive is missing. Sometimes the archive is there and the labels that would lead you to it are not."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Which channels usually carry an archive"
+   },
+   {
+    "type": "p",
+    "text": "Catch-up tends to appear on mainstream entertainment, news, documentary and sports channels, the places where a schedule is built from distinct programmes with clear start and finish times. General entertainment channels carrying dramas, soaps and talk shows are natural candidates. News channels make sense too, because bulletins and magazine programmes still have value a few hours after broadcast. Documentary and factual channels often archive well, since a nature programme or a history series loses little by being watched a day late. Children's channels can be quietly brilliant here, because a missed cartoon episode at breakfast is a genuine household emergency in some homes."
+   },
+   {
+    "type": "p",
+    "text": "Other channels are weaker candidates, and it is better to know that upfront. Channels that run long blocks of shopping, music videos or rolling filler may offer no archive at all, because there is no tidy programme boundary to replay. Some regional variants of a channel carry catch-up while a neighbouring region's version does not. Premium film channels sometimes archive a showing and sometimes leave the same film to the movie library instead. None of this is a fault in your player. Archive rights and technical arrangements sit behind each channel feed, and they differ from channel to channel in ways the viewer never sees."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "How far back can you go?"
+   },
+   {
+    "type": "p",
+    "text": "Honestly, it varies, and anyone who promises one fixed number of days across every channel is guessing. One channel might hold a short window covering the last day or so, another might stretch across several days, and a third might offer nothing beyond the programme that just finished. The window can also differ between two versions of what looks like the same channel, and it can change over time as feeds and arrangements change. Helix does not publish a guaranteed archive length that applies to the whole line-up, so the honest answer is to check the channels you care about in the guide itself."
+   },
+   {
+    "type": "p",
+    "text": "That honesty cuts both ways. A short window is still enormously useful for the most common job, which is watching something from earlier today or last night. Most missed programmes are not discovered a week later. They are discovered at half past ten, when someone sits down and realises the episode started at nine. For that job, even a modest archive transforms the evening. Where people get caught out is treating catch-up as storage for a whole season. Watch the episode within a day or two, or look for the series in the library, and the window will not bite you."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Time zones, guide clocks and other quiet traps"
+   },
+   {
+    "type": "p",
+    "text": "A surprising share of catch-up complaints turn out to be clock problems. The guide shows programmes against a time, your device has its own time zone setting, and the channel may broadcast from another country entirely. If your Firestick or Smart TV is set to the wrong time zone, the guide can appear shifted by an hour or more, so the programme you want seems to sit in the future or to have ended long ago. Before blaming the archive, check the device clock, set the time zone to your real location, and let the player refresh its guide data."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Sport replays are where catch-up shines"
+   },
+   {
+    "type": "p",
+    "text": "Live sport is the one part of television that still punishes lateness, because the result leaks everywhere. Catch-up gives some of that control back. Miss an early kick-off because of work, avoid the score on your phone, then open the sports channel archive and watch the full match from the start. The same applies to a late-night boxing card, an NBA game that finished while you slept, or a Formula 1 race from a time zone that had no respect for your Sunday morning. Our [Helix IPTV sports channels](/blog/helix-iptv-sports-channels) page covers where the major competitions sit in the line-up, which helps you find the right channel to scroll back through."
+   },
+   {
+    "type": "p",
+    "text": "A few habits protect the experience. Turn off score notifications before you open the archive, because a phone buzzing with the result ruins the replay faster than any technical fault. Start the programme from the beginning rather than joining a repeat broadcast halfway through. And accept that pre-match build-up and post-match analysis are separate programmes in the guide, so a full evening of coverage may mean selecting two or three archive entries in sequence. It is a small price for watching the match on your own schedule instead of the broadcaster's."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Catch-up or the movie and series library?"
+   },
+   {
+    "type": "p",
+    "text": "For films and full seasons, the library usually wins. It is organised by title, it does not expire on an archive window, and you can start episode one of a series without caring when any channel aired it. The [Helix IPTV movies and series](/blog/helix-iptv-movies-and-series) library is where most households end up for weekend films and box-set evenings. Catch-up wins for things tied to a broadcast moment: last night's episode, yesterday's news, a match, a talk show, a one-off special. Choosing the right door first saves the familiar routine of searching one place, failing, and then searching the other."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When a programme will not play"
+   },
+   {
+    "type": "p",
+    "text": "Greyed-out programmes are the most common frustration, and they usually mean one of three things. The channel may carry no archive, the programme may have aged out of the window, or the guide listing exists without a playable recording behind it. Try a different programme on the same channel from a few hours ago. If that plays, the channel archive works and the first programme has simply expired or was never stored. If nothing on the channel plays, that channel almost certainly has no catch-up, and no amount of button pressing will change it."
+   },
+   {
+    "type": "p",
+    "text": "A programme that starts at the wrong point, or shows a different show entirely, points at guide data or clock settings. Check the device time zone first, then refresh the guide inside the player and try again. Some players let you adjust a guide time offset, which can line listings up when a feed runs an hour adrift, but change it carefully and note the original value. An offset applied to fix one channel can shift every other channel's listings, turning a small annoyance into a guide nobody in the house can read."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Small habits that make catch-up work harder"
+   },
+   {
+    "type": "p",
+    "text": "The households that get the most from catch-up treat the guide as a planner rather than a channel list. A quick scroll through tomorrow's listings shows what will be available to replay, and a scroll through yesterday shows what is about to expire. That second habit matters most. Programmes near the edge of the archive window deserve priority, while a film sitting safely in the library can wait. Two minutes with the guide on a Sunday evening can rescue a documentary that would otherwise have vanished by Monday."
+   },
+   {
+    "type": "p",
+    "text": "Multiple screens change the maths in a good way. With a two-device or three-device plan, one person can watch a replay in the bedroom while another watches live sport in the living room, and nobody has to negotiate. Premium twelve months is $99.99 for one device, $159.99 for two devices, $224.99 for three and $269.99 for four, so the step up for a second screen is smaller than many people assume. Basic twelve months runs $59.99, with two devices at $109.99, three at $159.99 and four at $199.99 for households that need fewer channels."
+   },
+   {
+    "type": "p",
+    "text": "Shorter plans suit people who want to test the water first. Premium is $19.99 for one month, $49.99 for three months and $79.99 for six months. Basic is $14.99 for one month, $24.99 for three months and $39.99 for six months. Whichever tier you lean towards, the sensible order is the same: try the service on your own television, check catch-up on your own favourite channels, and only then decide whether a longer plan earns its place in the household budget."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Try the archive on your own channels first"
+   },
+   {
+    "type": "p",
+    "text": "That is exactly what the 24-hour free trial is for. Message us on WhatsApp at +212 604 034 330 and send: hello helix-iptv-tv.com, I want to start my 24-hour free trial. No card details are needed to begin. Use the trial evening to test live channels at peak time, scroll the archive on your regular channels, and open a film from the library, because those three checks cover how the service will actually feel in your home. A missed programme should be a minor inconvenience, not the end of the story, and a quick test will show you whether catch-up delivers that in practice."
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is catch-up TV on Helix IPTV?",
+    "a": "Catch-up is a rolling archive attached to supported live channels. When a programme finishes airing, it stays selectable in the programme guide for a limited window, and choosing it plays the broadcast from the beginning. You do not record anything yourself and no storage fills up at home. Availability depends on the channel, so some channels let you scroll back through yesterday while others offer no archive at all. The guide itself shows you which is which."
+   },
+   {
+    "q": "How do I watch a missed programme in TiviMate?",
+    "a": "Open the programme guide, move to a channel that carries an archive marker, and scroll backwards to the finished programme. Highlight it and press OK to play it from the start. If a short press only opens the programme details, long-press OK and choose the play or catch-up option from the small menu. IPTV Smarters Pro works in a similar way: open the channel guide, pick the date, then select the programme you missed."
+   },
+   {
+    "q": "How many days of catch-up does Helix IPTV keep?",
+    "a": "There is no single guaranteed number that applies across the whole line-up. Each channel keeps its own archive window, so one channel may hold a day or so, another may stretch across several days, and some channels carry no archive. The reliable way to check is to scroll backwards in the guide on the channels you watch most. Use the free 24-hour trial to test those exact channels before choosing a plan."
+   },
+   {
+    "q": "Why is a programme greyed out in the guide?",
+    "a": "A greyed-out programme usually means the channel has no archive, the programme has aged out of its archive window, or the guide listing has no playable recording behind it. Try a programme from a few hours ago on the same channel. If that plays, the archive works and the first programme has expired. If nothing on the channel plays, that channel almost certainly offers no catch-up, and the film or series library is the better place to look."
+   },
+   {
+    "q": "Can I watch missed sport with catch-up TV?",
+    "a": "Yes, where the sports channel carries an archive. Open the channel in the guide, scroll back to the match, and play it from the beginning, ideally with score notifications switched off so the result is not spoiled. Replays stay only while the archive window is open, so watch important games promptly rather than leaving them for the weekend. Picture quality follows the channel the match aired on, so choose the best-quality channel that showed it."
+   }
+  ]
  }
 ]
